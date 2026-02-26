@@ -1,0 +1,324 @@
+body {
+  margin: 0;
+  overflow-x: hidden;
+  padding-bottom: 20vh;
+}
+
+.container {
+  width: 990px;
+  height: 5790px;
+  margin: 0 auto;
+
+  background-image: url(../img/body.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.swiper {
+  width: 990px;
+  align-items: center;
+}
+
+.swiper-custom {
+  position: relative;
+  width: 990px;
+  height: 743px;
+  overflow: hidden;
+}
+
+.swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  transform: scale(1);
+  transition: transform 12s linear;
+}
+
+.swiper-custom .swiper-slide-active img {
+  transform: scale(1.2);
+}
+
+.swiper-fade .swiper-slide {
+  opacity: 0;
+  transition: opacity 4s ease;
+}
+
+.swiper-fade .swiper-slide-active {
+  opacity: 1;
+}
+
+.banner-overlay {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform: translateY(-50px);
+
+  text-align: center;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.title {
+  position: relative;
+  text-align: center;
+}
+
+.title::after {
+  content: "";
+  position: absolute;
+
+  left: -30px;
+  right: -30px;
+
+  top: 19%;
+  bottom: -80px;
+
+  background: #976a0aba;
+  z-index: -1;
+}
+
+.banner-title-img {
+  max-width: 450px;
+  width: 100%;
+  height: auto;
+  margin-bottom: 12px;
+}
+
+.banner-sub {
+  margin: 0;
+  color: #fff;
+
+  font-size: 30px;
+  line-height: 1.4;
+  letter-spacing: 0.10em;
+}
+
+.button-tab {
+  background: #8f0408;
+  padding: 24px 0;
+}
+
+.button-list {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  font-size: 24px;
+
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.button-list a {
+  color: #fff;
+  text-decoration: none;
+}
+
+/* HOTEL STAY SECTION */
+
+.hotel-stay {
+  margin-top: 60px;
+}
+
+.section-header {
+  width: 782px;
+  height: auto;
+  margin: 45px auto 0;
+  padding: 20px 0;
+
+  background: url('../img/background1.png') center / cover no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.section-title {
+  width: 80%;
+  height: auto;
+  display: block;
+}
+
+.swiper-hotel .swiper-stay {
+  margin-top: 75px;
+  width: 710px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.swiper-hotel .swiper-stay img {
+  width: 710px;
+  height: 535px;
+}
+
+.swiper-stay .slide-caption {
+  margin-top: -25px;
+  font-size: 22px;
+  background-color: #760a0ffa;
+  color: #fff;
+}
+
+.swiper-stay .slide-caption p {
+  padding-bottom: 25px;
+}
+
+.swiper-stay .slide-caption p {
+  padding: 20px 20px 24px;
+}
+
+.section-coupon{
+  margin-top: 75px;
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+}
+
+.coupon-card{
+  width: 442px;
+  height: 192px;
+  background-size: cover;
+  background-position: center;
+  position: relative; 
+}
+
+.coupon-content{
+  position: absolute;
+  inset: 0;
+  gap: 15px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;    
+  color: #fff;
+}
+
+.wrapper-family{
+  margin-top: 75px;
+  gap: 10px;
+}
+
+.wrapper-family{
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.wrapper-family .flex-left, .flex-right{
+  width: 45%;
+}
+
+.wrapper-family .flex-left{
+  background-image: url(../img/background-family.png);
+  align-items: center;
+  justify-content: center;
+  margin-left: 35px;
+}
+
+.wrapper-family .flex-left .flex-left-text{
+  padding-top: 25px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.wrapper-family .flex-left-text p{
+  margin-top: 25px;
+  padding-left: 15px;
+  padding-right: 15px;
+  text-align: center;
+
+}
+
+.button-family{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 100px;
+}
+
+.button-family .judul-family-button{
+  margin-bottom: 20px;
+}
+
+
+ .wrapper-family .flex-right .flex-right-bottom{
+  display: flex;
+  align-items: center;
+  margin-top: 5px;
+  margin-left: 3px;
+  gap: 15px;
+}
+
+.wrapper-camping {
+  margin: 100px 35px 0 35px;
+  width: 910px;
+}
+
+/* KONTEN UTAMA */
+.camping-main {
+  background-image: url(../img/background-camp.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+
+.camping-main {
+  display: flex;
+  gap: 15px;
+  height: 448px;
+  align-items: center;
+  justify-content: center;
+}
+
+.camping-main .camping-left img{
+  background-color: white;
+}
+
+/* KIRI & KANAN */
+.camping-left, .camping-right {
+  width: 45%;
+}
+
+/* GAMBAR SLIDER */
+.camping-left .swiper {
+  overflow: hidden;
+}
+
+.slide-camping img {
+  width: 455px;
+  height: 303px;
+  object-fit: cover;
+}
+
+.camping-left .swiper-slide {
+  /* border: 15px solid #fff; */
+  border-radius: 8px;
+  overflow: hidden; 
+}
+
+.camping-right{
+  display: flex;
+  flex-direction: column;
+}
+
+.camping-right p{
+  color: #fff;
+}
+
+
+/* Bagian Kupon */
+.camping-kupon{
+  margin-top: 45px;
+  display: flex;
+  gap: 25px;
+}
+
+
+
